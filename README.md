@@ -1,5 +1,7 @@
 # PocketAI Android APK Download
 
+[![Listed in ToolIndex](https://toolindex.org/badges/toolindex.svg)](https://toolindex.org/)
+
 ![PocketAI — private AI on your phone](media/banner.png)
 
 Official distribution repository for **PocketAI** — a private, on-device AI workspace for Android.
